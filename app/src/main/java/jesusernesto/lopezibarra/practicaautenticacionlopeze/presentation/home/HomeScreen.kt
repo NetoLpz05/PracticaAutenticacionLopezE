@@ -1,25 +1,19 @@
 package jesusernesto.lopezibarra.practicaautenticacionlopeze.presentation.home
 
-import android.util.Log
 import androidx.compose.foundation.*
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.*
 import androidx.compose.foundation.shape.*
-import androidx.compose.material3.Button
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.ui.*
 import androidx.compose.ui.draw.*
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Color.Companion.White
 import androidx.compose.ui.text.font.*
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.*
 import coil.compose.AsyncImage
-import com.google.firebase.firestore.FirebaseFirestore
-import com.google.firebase.firestore.ktx.firestore
-import com.google.firebase.ktx.Firebase
 import jesusernesto.lopezibarra.practicaautenticacionlopeze.presentation.model.*
 import androidx.compose.runtime.State
 import jesusernesto.lopezibarra.practicaautenticacionlopeze.ui.theme.Black
@@ -67,18 +61,6 @@ fun ArtistItemPreview(){
     )
     ArtistItem(artist = artist)
 }
-
-
-
-
-
-
-
-
-
-
-
-
 
 //fun createArtist(db: FirebaseFirestore){
 //    val random = (1..1000).random()

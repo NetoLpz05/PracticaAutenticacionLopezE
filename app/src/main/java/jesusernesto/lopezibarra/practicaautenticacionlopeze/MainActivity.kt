@@ -10,11 +10,7 @@ import androidx.compose.material3.*
 import androidx.compose.ui.*
 import androidx.navigation.*
 import androidx.navigation.compose.*
-import com.google.firebase.auth.*
-import com.google.firebase.auth.ktx.*
-import com.google.firebase.firestore.FirebaseFirestore
-import com.google.firebase.firestore.ktx.firestore
-import com.google.firebase.ktx.*
+import com.google.firebase.auth.FirebaseAuth
 import jesusernesto.lopezibarra.practicaautenticacionlopeze.ui.theme.PracticaAutenticacionLopezETheme
 
 class MainActivity : ComponentActivity() {
@@ -24,7 +20,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        auth = Firebase.auth
+        auth = FirebaseAuth.getInstance()
         setContent {
             navHostController = rememberNavController()
             PracticaAutenticacionLopezETheme {
